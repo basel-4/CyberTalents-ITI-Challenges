@@ -1,6 +1,10 @@
 # Competition
 
-> **Category:** Cybersecurity Fundamentals · **Challenge Type:** Terminology
+| Field | Details |
+| :--- | :--- |
+| **Platform** |  CyberTalents |
+| **Category** | Cybersecurity Fundamentals |
+| **Difficulty** | Easy |
 
 ---
 
