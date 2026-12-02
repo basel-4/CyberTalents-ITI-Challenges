@@ -3,8 +3,8 @@
 | Field | Details |
 | :--- | :--- |
 | **Platform** | CyberTalents |
-| **Category** | Cybersecurity Fundamentals |
-| **Difficulty** | Basic |
+| **Category** |  |
+| **Difficulty** | Easy |
 
 ---
 
